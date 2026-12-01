@@ -2,7 +2,7 @@
 
 This project forecasts the air temperature **24 hours ahead** from the last 5 days of weather data, and compares a SimpleRNN with an LSTM.
 
-**Notebook:** [`RNN_LSTM_Weather_Forecasting.ipynb`](RNN_LSTM_Weather_Forecasting.ipynb) · [Open in Colab](https://colab.research.google.com/drive/1yYv4SNjm73_pbrI4yDv1aKNWIvqd_7zC)
+**Notebook:** [Open in Colab](https://colab.research.google.com/drive/1yYv4SNjm73_pbrI4yDv1aKNWIvqd_7zC)
 
 ## 1. Introduction
 
